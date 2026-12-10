@@ -19,6 +19,11 @@ WHERE OrderID IN (SELECT OrderID
        WHERE ProductID = 34
        );
 
+-- SELECT ProductID
+--  FROM products
+--  WHERE ProductName = 'Sasquatch Ale';
+
+
 -- 4. What is the name of the employee that sold order 10266?
 SELECT FirstName, LastName
 FROM employees
